@@ -1,0 +1,30 @@
+services:
+  dish-suitability:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dish-suitability:latest
+    container_name: dish-suitability
+    ports:
+      - "8080:8080"
+    environment:
+      # Override the default port inside the container if needed.
+      PORT: "8080"
+    # Resource limits — keeps the app from starving other containers on the host.
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+        reservations:
+          memory: 256M
+    # Docker will call GET /health every 15 s; after 3 consecutive failures
+    # the container is marked unhealthy and docker-compose reports it.
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8080/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    # Restart on unexpected crash, but not when stopped intentionally.
+    restart: unless-stopped

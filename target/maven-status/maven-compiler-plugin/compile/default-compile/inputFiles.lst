@@ -1,0 +1,14 @@
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\DishSuitabilityApplication.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\model\DishSuitabilityResponse.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\exception\UnknownDishException.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\controller\DishSuitabilityController.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\controller\HealthController.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\domain\ChickenScorer.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\domain\PancakesScorer.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\exception\GlobalExceptionHandler.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\model\ErrorResponse.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\domain\Dish.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\domain\IceCreamScorer.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\service\DishSuitabilityService.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\domain\ScoringStrategy.java
+C:\Users\Bedamati\Downloads\dish-suitability _with docker\dish-suitability\src\main\java\com\example\dish\model\DishSuitabilityRequest.java

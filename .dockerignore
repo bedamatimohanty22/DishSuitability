@@ -1,0 +1,11 @@
+# Keep the Docker build context lean — only source files are needed.
+# The builder stage runs Maven inside the container, so local target/ is not needed.
+
+target/
+*.iml
+.idea/
+.vscode/
+.git/
+.gitignore
+*.md
+docker-compose.override.yml

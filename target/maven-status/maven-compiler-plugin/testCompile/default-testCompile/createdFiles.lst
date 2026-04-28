@@ -1,0 +1,4 @@
+com\example\dish\domain\IceCreamScorerTest.class
+com\example\dish\service\DishSuitabilityServiceTest.class
+com\example\dish\domain\ChickenScorerTest.class
+com\example\dish\domain\PancakesScorerTest.class

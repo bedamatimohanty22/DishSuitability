@@ -1,0 +1,14 @@
+com\example\dish\controller\HealthController.class
+com\example\dish\domain\ChickenScorer.class
+com\example\dish\domain\Dish.class
+com\example\dish\DishSuitabilityApplication.class
+com\example\dish\service\DishSuitabilityService.class
+com\example\dish\exception\GlobalExceptionHandler.class
+com\example\dish\controller\DishSuitabilityController.class
+com\example\dish\domain\PancakesScorer.class
+com\example\dish\model\DishSuitabilityRequest.class
+com\example\dish\domain\IceCreamScorer.class
+com\example\dish\domain\ScoringStrategy.class
+com\example\dish\exception\UnknownDishException.class
+com\example\dish\model\DishSuitabilityResponse.class
+com\example\dish\model\ErrorResponse.class
